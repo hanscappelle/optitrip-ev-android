@@ -26,6 +26,10 @@ more frequently) so that you can evaluate the latest changes and provide feedbac
 
 ## Version History
 
+### 0.11
+
+update target SDK
+
 ### 0.10.2
 
 obfuscation issue fixed
